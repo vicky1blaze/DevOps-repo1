@@ -8,7 +8,8 @@ pipeline {
 
             steps {
 
-                git branch: 'master'
+                git branch: 'master',
+                    url: 'https://github.com/vicky1blaze/DevOps-repo1.git'
 
                 echo 'Source code downloaded successfully!'
 
